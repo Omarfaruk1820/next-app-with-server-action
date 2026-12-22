@@ -1,0 +1,68 @@
+[
+  {
+    "id": "TASK-001",
+    "title": "Design Login and Registration UI",
+    "description": "Create responsive login and registration pages with email, password, Google authentication, and form validation.",
+    "status": "todo",
+    "priority": "high",
+    "dueDate": "2026-12-25T23:59:59.000Z",
+    "assignedTo": "user-001",
+    "tags": ["UI", "Authentication", "Frontend"],
+    "createdAt": "2026-12-20T09:00:00.000Z"
+  },
+  {
+    "id": "TASK-002",
+    "title": "Implement User Authentication API",
+    "description": "Develop secure user authentication APIs with Firebase authentication, JWT verification, and user profile synchronization.",
+    "status": "in-progress",
+    "priority": "urgent",
+    "dueDate": "2026-12-24T23:59:59.000Z",
+    "assignedTo": "user-002",
+    "tags": ["Backend", "API", "Authentication"],
+    "createdAt": "2026-12-20T10:30:00.000Z"
+  },
+  {
+    "id": "TASK-003",
+    "title": "Create Project Management Dashboard",
+    "description": "Build a dashboard to display total projects, active tasks, completed tasks, team members, and recent activities.",
+    "status": "todo",
+    "priority": "medium",
+    "dueDate": "2026-12-28T23:59:59.000Z",
+    "assignedTo": "user-003",
+    "tags": ["Dashboard", "React", "Frontend"],
+    "createdAt": "2026-12-21T08:00:00.000Z"
+  },
+  {
+    "id": "TASK-004",
+    "title": "Develop Task CRUD API",
+    "description": "Implement APIs to create, retrieve, update, and delete tasks with MongoDB integration and proper validation.",
+    "status": "in-progress",
+    "priority": "high",
+    "dueDate": "2026-12-26T23:59:59.000Z",
+    "assignedTo": "user-004",
+    "tags": ["Node.js", "Express.js", "MongoDB", "API"],
+    "createdAt": "2026-12-21T09:15:00.000Z"
+  },
+  {
+    "id": "TASK-005",
+    "title": "Implement Kanban Board",
+    "description": "Develop a drag-and-drop Kanban board with Todo, In Progress, and Completed columns. Update task status when tasks move between columns.",
+    "status": "review",
+    "priority": "urgent",
+    "dueDate": "2026-12-27T23:59:59.000Z",
+    "assignedTo": "user-001",
+    "tags": ["Kanban", "Drag-and-Drop", "React"],
+    "createdAt": "2026-12-21T11:00:00.000Z"
+  },
+  {
+    "id": "TASK-006",
+    "title": "Write Project Documentation",
+    "description": "Prepare technical documentation covering project setup, API endpoints, authentication, database structure, and deployment instructions.",
+    "status": "done",
+    "priority": "low",
+    "dueDate": "2026-12-30T23:59:59.000Z",
+    "assignedTo": "user-002",
+    "tags": ["Documentation", "Backend", "Deployment"],
+    "createdAt": "2026-12-22T07:30:00.000Z"
+  }
+]

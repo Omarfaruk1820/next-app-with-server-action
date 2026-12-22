@@ -9,7 +9,7 @@ const Navbar = () => {
 
       <li>
         {" "}
-        <a href="/post">Post</a>{" "}
+        <a href="/tasks">Tasks</a>{" "}
       </li>
 
       <li>
